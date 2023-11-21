@@ -1,0 +1,3 @@
+-   `$ cd backend`
+-   `$ python manage.py runserver localhost:8000`
+-   `$ python ../py_client/basic.py`
