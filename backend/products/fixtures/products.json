@@ -3,9 +3,9 @@
   "model": "products.product",
   "pk": 1,
   "fields": {
-    "title": "shirt",
+    "title": "Hello world",
     "content": "clothing",
-    "price": "25.00"
+    "price": "0.00"
   }
 },
 {
@@ -15,15 +15,6 @@
     "title": "Polo Shirt",
     "content": "clothing",
     "price": "125.00"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 3,
-  "fields": {
-    "title": "Polo Shoe",
-    "content": "shoe",
-    "price": "105.00"
   }
 },
 {
@@ -51,6 +42,78 @@
     "title": "panjabi",
     "content": null,
     "price": "200.00"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "title": "Hello world",
+    "content": null,
+    "price": "0.00"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "title": "underware",
+    "content": null,
+    "price": "10.00"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
   }
 }
 ]
