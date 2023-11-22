@@ -15,40 +15,16 @@ if "redirect_to_file" in sys.argv:
 # ============================================================================
 
 
-endpoint = "http://localhost:8000/"
-# endpoint2 = "https://httpbin.org/status/200/"
-endpoint2 = "https://httpbin.org/anything"
+endpoint = "http://localhost:8000/api/"
 
 # Normally 'HTTP Request' returns HTML and 'REST HTTP request' returns JSON object
-get_response = requests.get(
-    endpoint, 
-    data={"form_data": "form_data_value", "price": 10},
-    json={"title": "XYZ", "data1": "data1_val"},
-    params={"my_param1": "my_param_value1", "my_param2": "my_param_value2"}
-)
+get_response = requests.post(endpoint, json={"title": "underware", "price": 10})
 
+# print(get_response.text)
 
-print(get_response.status_code)
-print(get_response.text) # print raw text response
-print(get_response.headers)
+## Response object is JSON serializable only if it's JSON-Response
+print(get_response.json())
 
-# HTTP Request -> HTML
-
-# HTML is not convertible into JSON object.
-# print(get_response.json()) # --> ERROR !!
-
-# ============================================================================
-
-print("=="*30, "=="*30, sep="\n")
-
-response2 = requests.get(
-    endpoint2, 
-    # data={"form_data": "form_data_value", "price": 10},
-    json={"title": "XYZ", "data1": "data1_val"},
-    params={"my_param1": "my_param_value1", "my_param2": "my_param_value2"}
-)
-
-print(response2.text)
 
 
 # ============================================================================
