@@ -115,5 +115,23 @@
     "content": "Shirt",
     "price": "32.99"
   }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "title": "underware",
+    "content": null,
+    "price": "10.00"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "title": "Scarf",
+    "content": "this is a single view doing cool stuff",
+    "price": "15.00"
+  }
 }
 ]
