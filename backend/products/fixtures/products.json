@@ -3,41 +3,14 @@
   "model": "products.product",
   "pk": 1,
   "fields": {
-    "title": "Hello world",
+    "title": "Pant",
     "content": "clothing",
-    "price": "0.00"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 2,
-  "fields": {
-    "title": "Polo Shirt",
-    "content": "clothing",
-    "price": "125.00"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 4,
-  "fields": {
-    "title": "betl",
-    "content": null,
-    "price": "50.00"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 5,
-  "fields": {
-    "title": "pant",
-    "content": null,
     "price": "30.00"
   }
 },
 {
   "model": "products.product",
-  "pk": 6,
+  "pk": 2,
   "fields": {
     "title": "panjabi",
     "content": null,
@@ -46,92 +19,83 @@
 },
 {
   "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "title": "underware",
+    "content": null,
+    "price": "10.00"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
   "pk": 7,
   "fields": {
-    "title": "Hello world",
+    "title": "Shirt",
+    "content": "Shirt",
+    "price": "32.99"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "title": "underware",
     "content": null,
-    "price": "0.00"
+    "price": "10.00"
   }
 },
 {
   "model": "products.product",
   "pk": 9,
   "fields": {
-    "title": "underware",
+    "title": "Scarf",
     "content": null,
-    "price": "10.00"
+    "price": "15.00"
   }
 },
 {
   "model": "products.product",
   "pk": 10,
   "fields": {
-    "title": "Shirt",
-    "content": "Shirt",
-    "price": "32.99"
+    "title": "wallet",
+    "content": "wallet",
+    "price": "50.00"
   }
 },
 {
   "model": "products.product",
   "pk": 11,
   "fields": {
-    "title": "Shirt",
-    "content": "Shirt",
-    "price": "32.99"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 12,
-  "fields": {
-    "title": "Shirt",
-    "content": "Shirt",
-    "price": "32.99"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 13,
-  "fields": {
-    "title": "Shirt",
-    "content": "Shirt",
-    "price": "32.99"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 14,
-  "fields": {
-    "title": "Shirt",
-    "content": "Shirt",
-    "price": "32.99"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 15,
-  "fields": {
-    "title": "Shirt",
-    "content": "Shirt",
-    "price": "32.99"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 16,
-  "fields": {
-    "title": "underware",
-    "content": null,
-    "price": "10.00"
-  }
-},
-{
-  "model": "products.product",
-  "pk": 17,
-  "fields": {
-    "title": "Scarf",
-    "content": "this is a single view doing cool stuff",
-    "price": "15.00"
+    "title": "shirt",
+    "content": "shirt",
+    "price": "40.00"
   }
 }
 ]
