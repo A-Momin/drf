@@ -1,6 +1,7 @@
 from rest_framework import generics, mixins
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
+from rest_framework import authentication
 
 # from django.http import Http404
 from django.shortcuts import get_object_or_404
@@ -16,11 +17,10 @@ class ProductListCreateAPIView(StaffEditorPermissionMixin, generics.ListCreateAP
 
     def perform_create(self, serializer):
         # serializer.save(user=self.request.user)
-        # email = serializer.validated_dat.pop('email')
+        # email = serializer.validated_data.pop('email')
         title = serializer.validated_data.get('title')
         content = serializer.validated_data.get('content') or None
-        if content is None:
-            content = title
+        if content is None: content = title
         serializer.save(content=content)
         # send a Django signal
 

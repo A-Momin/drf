@@ -43,10 +43,10 @@ def add_perms_to_group(groupname='staffs', app_level='products', model_level='pr
     # Group.objects.filter(name='YourGroupName').delete()
 
 
-def add_user_to_group():
+def add_user_to_group(group_name='staffs', user_name='staff'):
 
-    group = Group.objects.get(name='staffs')
-    user = User.objects.get(username='staff')
+    group = Group.objects.get(name=user_name)
+    user = User.objects.get(username=user_name)
 
     # add the user to a group
     user.groups.add(group)
@@ -88,22 +88,8 @@ def add_products():
         product = Product(title = f'product-0{i}', content="", price=10)
         product.save()
 
-
 #=============================================================================
-def main():
-    create_super_staff_basic_users()
-    add_perms_to_group()
-    add_user_to_group()
-    add_perms_to_user()
-    add_products()
-#=============================================================================
-    
-
-data_dir = os.environ["DATA"]
-# Specify the file path
-file_path = data_dir + "/rough/output.txt"
-
-def save_output_in_file(content, file_path):
+def save_output_in_file(content, file_path=os.environ["DATA"] + "/rough/output.txt"):
 
     # Open the file in append mode
     with open(file_path, 'w') as file:
@@ -120,3 +106,17 @@ def json_dump(file_path, data):
     # Serialize list into a json file
     with open(file_path, 'w') as f:
         json.dump(data, f, indent=4)
+#=============================================================================
+
+
+
+
+
+#=============================================================================
+#=============================================================================
+def main():
+    create_super_staff_basic_users()
+    add_perms_to_group()
+    add_user_to_group()
+    add_perms_to_user()
+    add_products()

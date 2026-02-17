@@ -8,9 +8,7 @@ from products.serializers import ProductSerializer
 
 @api_view(['POST'])
 def api_home(request, *args, **kwargs):
-    """
-    DRF API View
-    """
+    """DRF API View"""
     serializer = ProductSerializer(data=request.data)
     if serializer.is_valid(raise_exception=True):
 
@@ -18,5 +16,5 @@ def api_home(request, *args, **kwargs):
         instance = serializer.save()
         print(serializer.data)
         return Response(serializer.data)
-    
+
     return Response({"invalid": "not good data"}, status=400)
