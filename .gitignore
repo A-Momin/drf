@@ -3,9 +3,7 @@
 *fixtures*
 *tmp*
 *pvt*
-bash_utils.sh
 commits.md
-notes.md
 db.sqlite*
 #=============================
 **/__pycache__/**
@@ -24,5 +22,6 @@ tmp
 *pvt*
 **tmp/**
 *venv
+*.venv
 commits.txt
 # =============================
